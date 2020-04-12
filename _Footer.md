@@ -1,1 +1,1 @@
-`&copy2020 :: All Rights Reserved - Contact the owner for projects, works and tutorials as the case may need`
+`&copy2020; :: MIT Licence for Pie
