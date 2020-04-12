@@ -1,1 +1,1 @@
-`&copy;`2020 MIT License for Pie
+2020 MIT License for Pie
