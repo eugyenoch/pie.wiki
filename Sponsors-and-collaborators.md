@@ -1,0 +1,1 @@
+Sponsors are welcome to contribute via any number of ways and Collaborators are welcome to contribute via Github to PieCSS and PieJS in any ways possible including but not limited to new issues, commits and other contributions. Collaborators and sponsors are treated as co-owners in the project.
