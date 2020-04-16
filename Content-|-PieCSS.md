@@ -1,5 +1,8 @@
 The following content for piecss is/has been available for 1.0+.
 Index release on Beta and contains the files:
+## Combined CSS file
+### pie.css
+*  Combined and easy to read and interpret CSS file - Recommended to use in production
 ## Part Files
 ### file/main.pie.css
 *  The main css declarations file that can be supported with other files.
@@ -21,6 +24,3 @@ The following are possible: cursor styling, cursor pointer styling, hiding/disab
 *  contains the loopy font and documentation
 ### include/font/trashco
 *  contains the trashco font and documentation
-## Combined CSS file
-### pie.css
-*  Combined and easy to read and interpret CSS file - Recommended to use in production
