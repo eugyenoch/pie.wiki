@@ -3,6 +3,7 @@ The following versions for piecss is/has been available.
 ### V1.0.0 BETA
 Index release on Beta and contains the files:
 * include/font/abeeze
+Contains the abeeze font and documentation
 * include/font/homoarak
 * include/font/loopy
 * include/font/trashco
