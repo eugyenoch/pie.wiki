@@ -1,5 +1,21 @@
 The following content for piejs is/has been available for 1.0+
 ## Included third party files
-### include/jQuery-3.4.1
+### include/jQuery-3.4.1/jQuery.js
 *  contains dependencies that are needed for parts of the pi.js functionality. Inside this folder are files like JQuery(version 3.4.1 shipped along)
+
+### location/geolocation.js
+*  The Geolocation plugin allows the user to provide their location to web applications. In most cases and for privacy concerns, the user is asked for permission to report location information. Geolocation is most accurate for devices with GPS and is mostly served over the https: protocol.
+
+### location/history.js
+*  The history JavaScript plugin contains URLs visited by a user a user can choose to go back or forward to previously loaded elements or URLs Important note.
+The history functions can be useful in building applications that need to move back or forward in calculated single or double steps.
+
+
+### location/redirect.js
+*  A redirect does what it says; moves the user from the current web page in view to a new called web page.In PieJS, there are three(3) coded methods to force a page or section redirect.
+**First method** is the invocation of the locationHref() function on an event which stimulates a mouse click on an object/element. 
+**Second method** is the invocation of the locationReplace() function on an event which stimulates an HTTP redirect.
+**Third method** is the invocation of the locationAssign() function on an event which also stimulates an HTTP redirect.
+
+
 
