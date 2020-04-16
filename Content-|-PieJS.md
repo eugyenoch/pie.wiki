@@ -19,5 +19,23 @@ The history functions can be useful in building applications that need to move b
 ## PieJS Math
 ### math.pie.js
 *  For building and running arithmetic, statistical and some financial calculations. The math.pie.js, contain directive already used in [calculator.js](https://github.com/eugyenoch/jscalculator) as developed by @eugyenoch
+## Timer
+### timer/clockdate.js
+*  This file contains the script to create a digital clock using system time and also include full date in the format(dd/mm/YYYY), when called.
+To use; make sure the appropriate script – `clockdate.js` – is linked in the current web page, as so.: 
+`<script src=“piejs/timer/clockdate.js"></script>`
+### timer/countdown.js
+*  This file contains the script to create a countdown timer to keep track of important events.
+To use; make sure the appropriate script – `countdown.js` – is linked in the current web page, as so.: 
+`<script src=“piejs/timer/countdown.js"></script>`
+### timer/dates.js
+*  This file contains the script to create a countdown timer to keep track of important events.
+To use; make sure the appropriate script – `dates.js` – is linked in the current web page, as so.: 
+`<script src=“piejs/timer/dates.js"></script>`
+
+**Note: If any PieJS file(s) was moved to a different folder, it is important to indicate the correct file path.**
+
+
+
 
 
