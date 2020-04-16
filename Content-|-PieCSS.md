@@ -24,3 +24,6 @@ The following are possible: cursor styling, cursor pointer styling, hiding/disab
 *  contains the loopy font and documentation
 ### include/font/trashco
 *  contains the trashco font and documentation
+
+
+**_Note: If any PieCSS file(s) was moved to a different folder, it is important to indicate the correct file path._**
