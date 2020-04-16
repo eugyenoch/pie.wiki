@@ -9,13 +9,13 @@ The following content for piejs is/has been available for 1.0+
 ### location/history.js
 *  The history JavaScript plugin contains URLs visited by a user a user can choose to go back or forward to previously loaded elements or URLs Important note.
 The history functions can be useful in building applications that need to move back or forward in calculated single or double steps.
-
-
 ### location/redirect.js
 *  A redirect does what it says; moves the user from the current web page in view to a new called web page.In PieJS, there are three(3) coded methods to force a page or section redirect.
 **First method** is the invocation of the locationHref() function on an event which stimulates a mouse click on an object/element. 
 **Second method** is the invocation of the locationReplace() function on an event which stimulates an HTTP redirect.
 **Third method** is the invocation of the locationAssign() function on an event which also stimulates an HTTP redirect.
+### location/reload.js
+*  Contains directives to reload pages in more ways. In JavaScript, there is a reload() method that does the same as the reload button in your browser, however, there may be times when a page is preferred to reload from server and in this case, call the `reloadServerDoc()` function on an event. If however, a cache based page reload is needed, then the `reloadCacheDoc()` function should be called instead.
 
 
 
