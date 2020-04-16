@@ -1,7 +1,13 @@
 The following content for piejs is/has been available for 1.0+
+## pie.js
+*  Main pie.js file which contains combined and easy to read and interpret JS file - Recommended to use in production
+
+## form.js
+*  Easy to read and interpret JS file for form data manipulation and form behavior control.
+
 ## Included third party files
 ### include/jQuery-3.4.1/jQuery.js
-*  contains dependencies that are needed for parts of the pi.js functionality. Inside this folder are files like JQuery(version 3.4.1 shipped along)
+*  Include folder contains dependencies that are needed for parts of the pie.js functionality. Inside this folder are files like JQuery(version 3.4.1 shipped along)
 
 ### location/geolocation.js
 *  The Geolocation plugin allows the user to provide their location to web applications. In most cases and for privacy concerns, the user is asked for permission to report location information. Geolocation is most accurate for devices with GPS and is mostly served over the https: protocol.
@@ -33,7 +39,7 @@ To use; make sure the appropriate script – `countdown.js` – is linked in the
 To use; make sure the appropriate script – `dates.js` – is linked in the current web page, as so.: 
 `<script src=“piejs/timer/dates.js"></script>`
 
-**Note: If any PieJS file(s) was moved to a different folder, it is important to indicate the correct file path.**
+**_Note: If any PieJS file(s) was moved to a different folder, it is important to indicate the correct file path._**
 
 
 
