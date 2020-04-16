@@ -16,6 +16,8 @@ The history functions can be useful in building applications that need to move b
 **Third method** is the invocation of the locationAssign() function on an event which also stimulates an HTTP redirect.
 ### location/reload.js
 *  Contains directives to reload pages in more ways. In JavaScript, there is a reload() method that does the same as the reload button in your browser, however, there may be times when a page is preferred to reload from server and in this case, call the `reloadServerDoc()` function on an event. If however, a cache based page reload is needed, then the `reloadCacheDoc()` function should be called instead.
-
+## PieJS Math
+### math.pie.js
+*  For building and running arithmetic, statistical and some financial calculations. The math.pie.js, contain directive already used in [calculator.js](https://github.com/eugyenoch/jscalculator) as developed by @eugyenoch
 
 
