@@ -1,6 +1,4 @@
-The following content for piecss is/has been available for 1.0+
-
-# V1.0+
+The following content for piecss is/has been available for 1.0+.
 Index release on Beta and contains the files:
 ## Part Files
 ### file/main.pie.css
