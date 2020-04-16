@@ -23,7 +23,6 @@ The following are possible: cursor styling, cursor pointer styling, hiding/disab
 *  contains the loopy font and documentation
 ### include/font/trashco
 *  contains the trashco font and documentation
-
 ## Combined CSS file
 ### pie.css
 *  Combined and easy to read and interpret CSS file - Recommended to use in production
