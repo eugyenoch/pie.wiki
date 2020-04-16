@@ -9,9 +9,9 @@ The following content for piejs is/has been available for 1.0+
 ### include/jQuery-3.4.1/jQuery.js
 *  Include folder contains dependencies that are needed for parts of the pie.js functionality. Inside this folder are files like JQuery(version 3.4.1 shipped along)
 
+## Location plugins
 ### location/geolocation.js
 *  The Geolocation plugin allows the user to provide their location to web applications. In most cases and for privacy concerns, the user is asked for permission to report location information. Geolocation is most accurate for devices with GPS and is mostly served over the https: protocol.
-
 ### location/history.js
 *  The history JavaScript plugin contains URLs visited by a user a user can choose to go back or forward to previously loaded elements or URLs Important note.
 The history functions can be useful in building applications that need to move back or forward in calculated single or double steps.
@@ -25,7 +25,7 @@ The history functions can be useful in building applications that need to move b
 ## PieJS Math
 ### math.pie.js
 *  For building and running arithmetic, statistical and some financial calculations. The math.pie.js, contain directive already used in [calculator.js](https://github.com/eugyenoch/jscalculator) as developed by @eugyenoch
-## Timer
+## Timer plugins
 ### timer/clockdate.js
 *  This file contains the script to create a digital clock using system time and also include full date in the format(dd/mm/YYYY), when called.
 To use; make sure the appropriate script – `clockdate.js` – is linked in the current web page, as so.: 
