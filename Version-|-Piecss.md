@@ -24,5 +24,6 @@ The following are possible: cursor styling, cursor pointer styling, hiding/disab
 ### include/font/trashco
 *  contains the trashco font and documentation
 
-## Combined CSS file - Recommended to use in production
+## Combined CSS file
 ### pie.css
+*  Combined and easy to read and interpret CSS file - Recommended to use in production
