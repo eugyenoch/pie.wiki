@@ -7,4 +7,4 @@ The following versions for piecss/js is/has been available for 1.0+
 ### V1.1.0 BETA
 *  Update all css files with explanatory header comments
 *  Update all js files with explanatory header comments
-*  Added timer folder and added clockdate.js; countdown.js and dates.js files to piejs folder.
+*  Added timer folder and added clockdate.js; countdown.js and dates.js files to the piejs parent.
