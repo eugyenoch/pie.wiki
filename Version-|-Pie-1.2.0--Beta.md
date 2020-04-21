@@ -1,5 +1,4 @@
-Pie 1.0.0 Index Beta Release
-The following versions for piecss/js is/has been available for 1.0+
+Pie 1.0.0 Index Beta Release and the following versions for piecss/js is/has been available for 1.0+
 
 ### V1.0.0 BETA
 *  _Released 13 April 2020_
