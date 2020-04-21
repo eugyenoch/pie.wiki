@@ -8,3 +8,7 @@ The following versions for piecss/js is/has been available for 1.0+
 *  Update all css files with explanatory header comments
 *  Update all js files with explanatory header comments
 *  Added timer folder and added clockdate.js; countdown.js and dates.js files to the piejs parent.
+### V1.2.0 BETA
+*  Edited header in all JS files
+*  Added Sass compliant files in css to include: __arc.pie.scss; _color.pie.scss; _colorVariable.pie.scss; _cursor.pie.scss; _typo.pie.scss; _vendor.pie.scss; _main.pie.scss._
+
