@@ -12,5 +12,5 @@ Pie 1.0.0 Index Beta Release and the following versions for piecss/js is/has bee
 ### V1.2.0 BETA
 *  _Released 21 April 2020_
 *  Edited header in all JS files
-*  Added Sass compliant files in css to include: _ _arc.pie.scss; _color.pie.scss; _colorVariable.pie.scss; _cursor.pie.scss; _typo.pie.scss; _vendor.pie.scss; _main.pie.scss._
+*  Added Sass compliant files in css to include: _arc.pie.scss; _color.pie.scss; _colorVariable.pie.scss; _cursor.pie.scss; _typo.pie.scss; _vendor.pie.scss; _main.pie.scss.
 
